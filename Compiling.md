@@ -1,11 +1,38 @@
-OTTO is confirmed to run on the following OS and complier:
+The OTTO is written in bleeding edge C++17 and is confirmed to run on the following OS and complier:
 * Arch Linux - Clang and GCC
 * Ubuntu 17.04 - Clang
 * OSX 10.13.1 - Clang (macports)
 * OSX 10.12.6 - Clang (homebrew)
 * OSX 10.11.5 - Clang (homebrew)
 
-# OSX
+Please read first the OS specific instructions ( [Linux](#linux), [OSX](#osx) ) and finally the [Build and run the OTTO](#build) below. We also have some [hints for developers](#developer).
+
+# <a name="linux"></a>Linux
+
+First of all, you need a up to date compiler: GCC-7 or clang 5.0 should work. The biggest problem is the standard library. Currently i think only libstdc++ 7 has all that we need.
+
+
+## Debian / Ubuntu
+
+1. Install the dependencies. If you don't have g++-7, google how to get it for your specific version.
+ ```
+ apt install jackd\
+    g++-7\
+    libjack-jackd2-dev\
+    libgles2-mesa-dev -y
+ ```
+2. You will also need cmake 3.8 or above, get it [from the official site](https://cmake.org/download/)
+
+3. I recommend also installing patchage and jack-keyboard, but they are in no way required.
+ ```
+ apt install patchage\
+    jack-keyboard
+ ```
+
+4. Move on to [build and run the OTTO](#build)
+
+
+# <a name="osx"></a>OSX
 
 On OSX, you need at least clang 5.0, with its corresponding `libc++` implementation. You can install it from source, or using a package manager like [homebrew](https://brew.sh/) or [macports](https://www.macports.org/).
 
@@ -45,8 +72,9 @@ Open a terminal and run the following commands:
 
  # You should see something like clang version 5.0.0
  ```
+5. Move on to [build and run the OTTO](#build)
 
-## Build and run the OTTO (for all OS')
+# <a name="build"></a> Build and run the OTTO (for all OS')
 
 1. Clone the OTTO repo to your local drive:
  ```shell
@@ -80,7 +108,7 @@ Open a terminal and run the following commands:
  ./bin/otto
  ```
 
-# Hints for developers
+# <a name="developer"></a> Hints for developers
 
 1. To run the test set:
  ```shell
