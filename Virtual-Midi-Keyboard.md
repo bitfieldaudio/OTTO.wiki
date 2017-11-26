@@ -31,7 +31,8 @@ in "Reaper64":
 * On the new track turn the volume all the way down (you want to hear the OTTO sampler!)
 * View > Virtual Midi Keyboard
 
-in "OTTO":
+in "Terminal" (another window than the jackd window):
+* start OTTO, make sure you are in the root directory of otto `./bin/otto`
 * go to the sampler with ctrl-j
 
 in "qjackctl":
