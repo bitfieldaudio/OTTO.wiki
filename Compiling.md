@@ -1,5 +1,14 @@
+OTTO is confirmed to run on the following OS and complier:
+* Arch Linux - Clang and GCC
+* Ubuntu 17.04 - Clang
+* OSX 10.13.1 - Clang (macports)
+* OSX 10.12.6 - Clang (homebrew)
+* OSX 10.11.5 - Clang (homebrew)
+
 # OSX
-On OSX, you need at least clang 5.0, with its corresponding `libc++` implementation. You can install it from source, or using a package manager like [homebrew](https://brew.sh/) or [macports](https://www.macports.org/)
+
+On OSX, you need at least clang 5.0, with its corresponding `libc++` implementation. You can install it from source, or using a package manager like [homebrew](https://brew.sh/) or [macports](https://www.macports.org/).
+
 
 ## Get dependencies using Homebrew
 
@@ -12,12 +21,14 @@ On OSX, you need at least clang 5.0, with its corresponding `libc++` implementat
  ```shell
  xcode-select --install
  ```
-3. Install jack2 from http://jackaudio.org/downloads/ . (at the moment the homebrew version is too old, but this might change)
+3. Install jack2 from http://jackaudio.org/downloads/ . (at the moment the homebrew version is too old, but this might 
+ change)
 
 4. Install dependencies (cmake 3.8+ and clang 5.0 and git):
  ```shell
  brew install llvm cmake git
  ```
+
 5. Brew specific steps. These might vary if you're using another install method for llvm.  
  Add homebrew and llvm/clang to your PATH:
  ```shell
@@ -36,14 +47,15 @@ On OSX, you need at least clang 5.0, with its corresponding `libc++` implementat
  ```
  You should see something like `clang version 5.0.0`
 
-# Build and run the OTTO
+## Build and run the OTTO
 
-1. Get OTTO repo from github
+1. Clone the OTTO repo from github:
  ```shell
  git clone https://github.com/topisani/OTTO
  cd OTTO
  ```
-2. Configure build
+
+2. Configure build:
  OTTO uses cmake, a popular C/C++ metabuildsystem. The first time you want to build the OTTO, you have to run
  ```shell
  cmake .
@@ -53,27 +65,33 @@ On OSX, you need at least clang 5.0, with its corresponding `libc++` implementat
  ```shell
  The CXX compiler identification is Clang 5.0.0
  ```
- You can pass a couple of configure options to cmake, to see a list, run `cmake -LH`. For example, to disable the debug ui, configure otto with `cmake . -DOTTO_DEBUG_UI=OFF`
+ You can pass a couple of configure options to cmake, to see a list, run `cmake -LH`. For example, to disable the debug ui, 
+ configure otto with `cmake . -DOTTO_DEBUG_UI=OFF`
+
 3. Build
  If cmake ran correctly, you should now be able to simply run `make`
-5. start jack in another terminal window:
+
+4. start jack in another terminal window:
  ```shell
  jackd -X coremidi -d coreaudio -r 48000 -p 1024
  ```
-6. Start OTTO in the root of the git clone. In case you compiled OTTO in another directory (f.ex. build), make sure you still run it from the root of the clone, since it depends on the `data` folder at runtime.
+
+5. Start OTTO in the root of the git clone. In case you compiled OTTO in another directory (f.ex. build), make sure you still run it from the root of the clone, since it depends on the `data` folder at runtime.
  ```shell
  ./bin/otto
  ```
 
-### For developers 
+# Hints for developers
+
 1. To run the test set:
  ```shell
  ./bin/tests
  ```
 
 2. To recompile OTTO:
- Normally it's enough to run `make` again, but sometimes (for example when you add new files) you have to run `cmake .` again. When you do so, make sure the correct invironment variables are set.
- If something has really gone wrong with cmake, you can clear its cache by running 
+ Normally it's enough to run `make` again, but sometimes (for example when you add new files) you have to run `cmake .` 
+ again. When you do so, make sure the correct environment variables are set. If something has really gone wrong with cmake, 
+ you can clear its cache by running 
  ```shell
  rm -rf CMakeFiles CMakeCache.txt
  ```
