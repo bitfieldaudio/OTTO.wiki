@@ -18,8 +18,8 @@ You can install the dependencies of OTTO on your own or use a package manager li
 
 4. let's continue in a copy paste friendly way - adjust to your needs:
  ```
- # install cmake 3.8+ and clang 5.0 and git (may take a while to install)
- brew install llvm cmake git
+ # install gcc 7.2+, cmake 3.8+ and clang 5.0 and git (may take a while to install)
+ brew install gcc llvm cmake git
  # get OTTO repo from github
  git clone https://github.com/topisani/OTTO
  cd OTTO
