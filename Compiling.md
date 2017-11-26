@@ -95,12 +95,10 @@ Open a terminal and run the following commands:
  make
  ```
 
-4. start jack in another terminal window:
+4. On OSX, you have to pass a flag to jack for it to bridge to coremidi (native) midi devices. To do so, start jack like this in a different terminal window before running the OTTO
  ```shell
- # for osx:
+ # only for osx:
  jackd -X coremidi -d coreaudio -r 48000 -p 1024
- # for linux:
- jackd -X jackmidi -d coreaudio -r 48000 -p 1024
  ```
 
 5. Start OTTO in the root of the git clone. In case you compiled OTTO in another directory (f.ex. build), make sure you still run it from the root of the clone, since it depends on the `data` folder at runtime.
@@ -121,4 +119,12 @@ Open a terminal and run the following commands:
  you can clear its cache by running 
  ```shell
  rm -rf CMakeFiles CMakeCache.txt
+ ```
+
+3. normally jackd messages are filling up the terminal window. if you want to prevent it, run jackd in another terminal window:
+ ```shell
+ # for osx:
+ jackd -X coremidi -d coreaudio -r 48000 -p 1024
+ # for linux:
+ jackd -X jackmidi -d coreaudio -r 48000 -p 1024
  ```
