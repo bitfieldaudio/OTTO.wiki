@@ -46,12 +46,15 @@ Open a terminal and run the following commands:
  /usr/bin/ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install)"
  ```
 
-2. If not already installed, install XCode's command tools
+2. If not already installed, install XCode's command tools:
  ```shell
  xcode-select --install
  ```
 
-3. Install jack2 from http://jackaudio.org/downloads/ . (at the moment the homebrew version is too old)
+3. Install jack2 from http://jackaudio.org/downloads/ . (at the moment the homebrew version is too old). The first time jack starts, the startup arguments will be written to `~/.jackdrc`. To enable audio and midi support, change the content of the file to:
+ ```shell
+ /usr/local/bin/jackd -Xcoremidi -dcoreaudio -r48000 -p1024
+ ```
 
 4. install the dependencies and prepare your environment:
  ```shell
@@ -83,7 +86,7 @@ Open a terminal and run the following commands:
  ```
 
 2. Configure the build:
- the following command will print a lot of lines. If your setup is correct you should see a line with `The CXX compiler identification is Clang 5.0.0 `
+ the following command will print a lot of lines. If your setup is correct you should see a line with `The CXX compiler identification is Clang 5.0.0 `.
  You can pass a couple of configure options to cmake, to see a list, run `cmake -LH`. For example, to disable the debug ui, configure otto with `cmake . -DOTTO_DEBUG_UI=OFF`
  ```shell
  cmake .
@@ -95,13 +98,7 @@ Open a terminal and run the following commands:
  make
  ```
 
-4. On OSX, you have to pass a flag to jack for it to bridge to coremidi (native) midi devices. To do so, start jack like this in a different terminal window before running the OTTO
- ```shell
- # only for osx:
- jackd -X coremidi -d coreaudio -r 48000 -p 1024
- ```
-
-5. Start OTTO in the root of the git clone. In case you compiled OTTO in another directory (f.ex. build), make sure you still run it from the root of the clone, since it depends on the `data` folder at runtime.
+4. Start OTTO in the root of the git clone. In case you compiled OTTO in another directory (f.ex. build), make sure you still run it from the root of the clone, since it depends on the `data` folder at runtime.
  ```shell
  ./bin/otto
  ```
@@ -121,10 +118,7 @@ Open a terminal and run the following commands:
  rm -rf CMakeFiles CMakeCache.txt
  ```
 
-3. normally jackd messages are filling up the terminal window. if you want to prevent it, run jackd in another terminal window:
+3. normally jackd messages are filling up the terminal window. if you want to prevent it, run jackd in another terminal window. You can run with the arguments defined in ~/.jackdrc :
  ```shell
- # for osx:
- jackd -X coremidi -d coreaudio -r 48000 -p 1024
- # for linux:
- jackd -X jackmidi -d coreaudio -r 48000 -p 1024
+ source ~/.jackdrc
  ```
