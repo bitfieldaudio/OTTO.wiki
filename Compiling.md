@@ -53,6 +53,7 @@ Open a terminal and run the following commands:
 
 3. Install jack2 from http://jackaudio.org/downloads/ . (at the moment the homebrew version is too old). The first time jack starts, the startup arguments will be written to `~/.jackdrc`. To enable audio and midi support, change the content of the file to:
  ```shell
+ # file ~/.jackdrc
  /usr/local/bin/jackd -Xcoremidi -dcoreaudio -r48000 -p1024
  ```
 
