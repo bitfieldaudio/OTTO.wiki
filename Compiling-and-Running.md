@@ -19,7 +19,12 @@ First of all, you need a up to date compiler: GCC-7 or clang 5.0 should work. Th
    apt install jackd\
     g++-7\
     libjack-jackd2-dev\
-    libgles2-mesa-dev -y
+    libgles2-mesa-dev\
+    libxrandr-dev\
+    libxinerama-dev\
+    libxcursor-dev\
+    libgl1-mesa-dev\
+    libxi-dev -y
    ```
 2. You will also need cmake 3.8 or above, get it [from the official site](https://cmake.org/download/)
 
