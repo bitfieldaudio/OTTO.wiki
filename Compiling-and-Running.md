@@ -1,24 +1,32 @@
-The OTTO is written in bleeding edge C++17 and is confirmed to run on the following OS and complier:
+The OTTO is written in bleeding edge C++17 and is confirmed to run on the following OS and compilers:
 * Arch Linux - Clang and GCC
-* Ubuntu 17.04 - Clang
+* Ubuntu 17.04 - Clang and GCC
+* Ubuntu 14.04 - Clang and GCC
 * OSX 10.13.1 - Clang (macports)
 * OSX 10.12.6 - Clang (homebrew)
 * OSX 10.11.5 - Clang (homebrew)
 
-Please read first the OS specific instructions ( [Linux](#linux), [OSX](#osx) ) and finally the [Build and run the OTTO](#build) below. We also have some [hints for developers](#developer) and a [Troubleshoot](#troubleshoot) section.
+Additionally, it is [tested continuously](https://travis-ci.org/topisani/OTTO) on
+* Ubuntu 14.04 - Clang and GCC
+* OSX Xcode 9.1 - Clang (homebrew)
+
+Since the OTTO is written in C++17, you need a new compliant C++ compiler. This basically means `clang >= 5.0` or `GCC >= 7.2`. For the same reason, you will need `cmake >= 3.8`.
+
+The OTTO builds most of its dependencies itself, so all you really need to install is [jack](http://jackaudio.org), and on some platforms the dependencies of [glfw](https://github.com/glfw/glfw), which is used for window creations and user input integration.
+
+Please read first the OS specific instructions ( [Linux](#linux), [OSX](#osx) ) on how to install the dependencies, and finally the [Build and run the OTTO](#build) below. We also have some [hints for developers](#developer) and a [Troubleshoot](#troubleshoot) section.
+
 
 # <a name="linux"></a>Linux
 
-. The biggest problem is the standard library. Currently only libstdc++ 7 has all that we need.
-
+You should be able to adapt the debian/ubuntu specific instructions below to your distro. If you do so, feel free to write up a guide and put it here.
 
 ## Debian / Ubuntu
 
-1. Install the dependencies.
-   ```
+1. Install the runtime dependencies.
+   ```shell
    apt install jackd\
    libjack-jackd2-dev\
-   libgles2-mesa-dev\
    libxrandr-dev\
    libxinerama-dev\
    libxcursor-dev\
@@ -27,20 +35,20 @@ Please read first the OS specific instructions ( [Linux](#linux), [OSX](#osx) ) 
    ```
 
 2. The OTTO complies with gcc-7.2 or clang-5.0. If you don't have g++-7.2 or clang-5.0, google how to get it for your specific version.
-   ```
-   apt install gcc-7.2
+   ```shell
+     apt install gcc-7.2
    # apt install clang-5.0
    ```
-
-3. You will also need cmake 3.8 or above, get it [from the official site](https://cmake.org/download/)
-
-4. I recommend also installing patchage and jack-keyboard, but they are in no way required.
+   Remember to set these environment variables to the correct paths, so cmake picks up the right compiler.
+   ```shell
+     export CC=gcc-7.2 CXX=g++-7.2
+   # export CC=clang-5.0 CXX=clang++-5.0
    ```
-   apt install patchage\
-      jack-keyboard
-   ```
+   Those of course have to be set in every new shell you open, so consider adding them to your `~/.profile`
 
-5. Move on to [build and run the OTTO](#build)
+3. You will also need cmake 3.8 or above, get it [from the official site](https://cmake.org/download/) for now
+
+4. Move on to [build and run the OTTO](#build)
 
 
 # <a name="osx"></a>OSX
@@ -88,6 +96,10 @@ Open a terminal and run the following commands:
    # You should see something like clang version 5.0.0
    ```
 5. Move on to [build and run the OTTO](#build)
+
+# <a name="windows"></a> Windows
+
+Currently, noone has successfully built the OTTO on windows, but the work required to do so _should_ be minimal. Once again, feel free to take a stab at this
 
 # <a name="build"></a> Build and run the OTTO (for all OS')
 
@@ -140,12 +152,11 @@ Open a terminal and run the following commands:
 
 1. Error `GLX: Failed to create context: GLXBadFBConfig`:
    Check the OpenGL Version your driver supports with `glxinfo | grep version`. You will see an output similar to:
-   ```
+   ```shell
    server glx version string: 1.4
    client glx version string: 1.4
    GLX version: 1.4
    OpenGL version string: 2.1 Mesa 10.1.3
    OpenGL shading language version string: 1.20
    ```
-   Here the supported OpenGL version is 2.1. The OTTO needs an OpenGL Version of 3.3 or more. Try to update your graphic card 
- driver.
+   Here the supported OpenGL version is 2.1. The current OTTO graphics implementation needs an OpenGL Version of 3.3 or more. Try to update your graphic card driver. If thats not possible, take a look at adapting/rewriting [glfw-impl.cpp](https://github.com/topisani/OTTO/blob/master/src/core/ui/glfw-impl.cpp)for your driver, and submit a pull request!
