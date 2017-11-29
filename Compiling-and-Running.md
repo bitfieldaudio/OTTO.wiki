@@ -9,32 +9,38 @@ Please read first the OS specific instructions ( [Linux](#linux), [OSX](#osx) ) 
 
 # <a name="linux"></a>Linux
 
-First of all, you need a up to date compiler: GCC-7 or clang 5.0 should work. The biggest problem is the standard library. Currently i think only libstdc++ 7 has all that we need.
+. The biggest problem is the standard library. Currently only libstdc++ 7 has all that we need.
 
 
 ## Debian / Ubuntu
 
-1. Install the dependencies. If you don't have g++-7, google how to get it for your specific version.
+1. Install the dependencies.
    ```
    apt install jackd\
-    g++-7\
-    libjack-jackd2-dev\
-    libgles2-mesa-dev\
-    libxrandr-dev\
-    libxinerama-dev\
-    libxcursor-dev\
-    libgl1-mesa-dev\
-    libxi-dev -y
+   libjack-jackd2-dev\
+   libgles2-mesa-dev\
+   libxrandr-dev\
+   libxinerama-dev\
+   libxcursor-dev\
+   libgl1-mesa-dev\
+   libxi-dev -y
    ```
-2. You will also need cmake 3.8 or above, get it [from the official site](https://cmake.org/download/)
 
-3. I recommend also installing patchage and jack-keyboard, but they are in no way required.
+2. The OTTO complies with gcc-7.2 or clang-5.0. If you don't have g++-7.2 or clang-5.0, google how to get it for your specific version.
+   ```
+   apt install gcc-7.2
+   # apt install clang-5.0
+   ```
+
+3. You will also need cmake 3.8 or above, get it [from the official site](https://cmake.org/download/)
+
+4. I recommend also installing patchage and jack-keyboard, but they are in no way required.
    ```
    apt install patchage\
       jack-keyboard
    ```
 
-4. Move on to [build and run the OTTO](#build)
+5. Move on to [build and run the OTTO](#build)
 
 
 # <a name="osx"></a>OSX
