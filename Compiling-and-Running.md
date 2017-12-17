@@ -87,8 +87,8 @@ Open a terminal and run the following commands:
    # Use these exports on every new shell you want to compile OTTO (or add them to your ~/.bash_profile)
    export CC=clang
    export CXX=clang++
-   export CXXFLAGS=""
-   export LDFLAGS="$(brew info llvm | grep LDFLAGS= | cut -d = -f 2 | tr '"' ' ')"
+   export CXXFLAGS="-I/usr/local/opt/llvm/include -I/usr/local/include"
+   export LDFLAGS="-L/usr/local/lib $(brew info llvm | grep LDFLAGS= | cut -d = -f 2 | tr '"' ' ')"
 
    # To confirm that you've exported these variables correctly, call
    $CXX --version
