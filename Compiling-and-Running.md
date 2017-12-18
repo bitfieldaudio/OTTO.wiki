@@ -5,6 +5,7 @@ The OTTO is written in bleeding edge C++17 and is confirmed to run on the follow
 * OSX 10.13.1 - Clang (macports)
 * OSX 10.12.6 - Clang (homebrew)
 * OSX 10.11.5 - Clang (homebrew)
+* OSX 10.13.2 - Clang (homebrew)
 
 Additionally, it is [tested continuously](https://travis-ci.org/topisani/OTTO) on
 * Ubuntu 14.04 - Clang and GCC
