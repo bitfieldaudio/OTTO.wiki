@@ -28,7 +28,7 @@ in "Reaper64":
 * In the "Midi outputs" (lower part of the window) right click on "Apple Inc IAC Driver Bus" and "Enable output"
 * Track > insert virtual instrument on new track...
 * Select f.ex "AUI: Apple AUIMidiSynth"
-* On the new track turn the volume all the way down (you want to hear the OTTO sampler!)
+* On the new track turn the volume all the way down (you want to hear the OTTO sampler!), click on the small "I/O" button and set the "MIDI Hardware Output" to "Apple Inc IAC Driver - bus" 
 * View > Virtual Midi Keyboard
 
 in "Terminal" (another window than the jackd window):
