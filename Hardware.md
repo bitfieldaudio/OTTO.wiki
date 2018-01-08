@@ -23,7 +23,7 @@ Some developers are in the process to build the OTTO but at the moment there are
 * 1x Speaker
 * different resistors, capacitors, cables, a breadboard, etc.
 
-#### Mandatory
+#### Optional
 
 * 1x Rechargeable Battery
 * 1x TEA5767 76-108MHZ FM Stereo Radio Module with Antenna
