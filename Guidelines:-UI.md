@@ -1,6 +1,6 @@
 # OTTO General Design Ruleset 
 
-** We are currently in the processo of redesigning our UI, so none of the below applies anymore :)**
+**We are currently in the processo of redesigning our UI, so none of the below applies anymore :)**
 (version 0.1, 12-09-2017)
 
 Hi! 
