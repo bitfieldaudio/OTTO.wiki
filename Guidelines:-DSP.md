@@ -14,5 +14,10 @@ Apart from these fundamental requirements, both must also adhere to the OTTO des
 ## Faust
 A good place to start to learn and use the Faust language is to look at the documentation above. If you do not want to compile the files yourself, use the online Faust [Editor](https://faust.grame.fr/editor/). If you get lost in your code, the Faust [Online Compiler](http://faust.grame.fr/onlinecompiler/) can also be used. This can give you a block-diagram of your code, etc.
 
+The online editor also has Polyphonic Midi support in some browsers (firefox, I think) so it is very good for testing synthesizer engines.
+
 ## Audio effects
-As mentioned: They should be stereo in, stereo out. Have 4 adjustable parameters. 
+As mentioned: They should be stereo in, stereo out. Have 4 adjustable parameters. A simple example can be found HERE (Insert example!)
+
+## Synthesizers 
+These are a bit more complicated, since we do not use the built-in polyphonic capabilities of Faust. Instead, we rely on our own voice allocation system. We define six independent voices in the Faust code, and then allocate the voices ourselves. Only the code for a single voice is needed. Apart from this, each voice is equipped with its own ADSR envelope. This can all be found in the simple example HERE (another example!)
