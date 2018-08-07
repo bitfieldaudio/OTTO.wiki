@@ -78,4 +78,22 @@ If you want to use other colours than the ones used in Otto, that’s fine. Do h
 
 I wasn’t sure if I had to really list this, but still, here we go: The background is always black. No exceptions.
 
+### Canvas
+
+I use this plugin to export from Adobe Illustrator to HTML Canvas.
+[Click here.](https://github.com/mikeswanson/Ai2Canvas)
+
 If you have any questions at all, feel free to hop by in the Otto Discord channel. I'll be there.
+
+***
+
+### Examples.
+
+Here's some examples, so you can kind of catch the drift.
+![](http://pvt.albertsm.it/ui/Otto2-02.jpg)
+![](http://pvt.albertsm.it/ui/Otto2-03.jpg)
+![](http://pvt.albertsm.it/ui/Otto2-05.jpg)
+![](http://pvt.albertsm.it/ui/Otto2-06.jpg)
+![](http://pvt.albertsm.it/ui/Otto2-07.jpg)
+![](http://pvt.albertsm.it/ui/Otto2-09.jpg)
+![](http://pvt.albertsm.it/ui/Otto2-10.jpg)
