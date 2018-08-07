@@ -67,13 +67,6 @@ With Otto we’re trying to use a default set of colours, to give the style a re
 * Yellow
 * Red
 
-**Current experimental extra additions** (on behalf of Albert)
-* Slightly Dark Orange
-* Blueish Gray
-* Dark Gray
-
-For the main colours, it’s usual to use both the light and dark version of given colour. Look further down in this document to find the HEX codes for these colours.
-
 If you want to use other colours than the ones used in Otto, that’s fine. Do however make sure the colours fit together, as we really value this at Otto. We might ask you to try the default colours though, again, uniformity is the goal here. (very contradictory, i know).
 
 ## Background
@@ -139,3 +132,14 @@ Here's some examples, so you can kind of catch the drift.
 ![](http://pvt.albertsm.it/ui/Otto2-10.jpg)
 > Above you see the _Black Hole_ (I just made that up). It's a reverb.
 > You get to size the rings, size the whole UI, add more lines, and change the distance between the portals.
+
+
+***
+
+## Hexcodes, as promised. Also, you made it to the end. Well done.
+
+**Main colours**
+* Blue - #189CD9
+* Green - #94C11F
+* Yellow - #FBB80B
+* Red - #E5352B
