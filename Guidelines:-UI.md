@@ -16,6 +16,8 @@ If you are familiar with the OP-1, you will probably know that one of the charms
 
 Now, there are no rules to the amount of quirck in the Otto, really. However, in my (Albert's) opinion it’s good to keep the quirck down to a minimum where it’s at a level where it’s clear to understand what you’re trying to say with given metaphor/abstraction, while still giving enough information and reference to visually understand what’s going on. I also think it’s important to realise that that’s the main goal for the graphics: to understand what you are changing, by simply looking at the visual.
 
+##
+
 ## Font
 
 We **had** created a special font for the Otto, conveniently called ‘Otto’. 
@@ -51,7 +53,7 @@ Currently almost every line used in Otto is a 6.0 (pt) thickness line. Why is th
 
 One other thing worth mentioning is that all lines in Otto have rounded endcaps. 
 
-### Dotted Lines / Grids
+## Dotted Lines / Grids
 
 According to Topisani, dotted lines are hard to code. So, unless you’re some kind of code wizard, try to avoid these or try to flatten them so that they’re individual objects. 
 
@@ -74,20 +76,39 @@ For the main colours, it’s usual to use both the light and dark version of giv
 
 If you want to use other colours than the ones used in Otto, that’s fine. Do however make sure the colours fit together, as we really value this at Otto. We might ask you to try the default colours though, again, uniformity is the goal here. (very contradictory, i know).
 
-### Background
+## Background
 
 I wasn’t sure if I had to really list this, but still, here we go: The background is always black. No exceptions.
 
-### Canvas
+## Canvas
 
 I use this plugin to export from Adobe Illustrator to HTML Canvas.
 [Click here.](https://github.com/mikeswanson/Ai2Canvas)
+
+## Encoders / parameters
+
+It's good to know that ALL the UI will have 4 parameters. This has to reflect somehow in your design, as you have to be able to visually control 4 things, as you have 4 encoders at your disposal. Please think of this when you design UI. We're really trying to not overcomplicate things for the user here. :)
+
+## Animation
+
+I'm not sure how the animating part will work yet, this is something that Tobias is working on.
+I will update this page when we have a (working) concept for that.
+
+Meanwhile, when you're designing, you can already think of how you'd like things to go about.
+It really helps if you use your imagination, and think of where you want this UI to go, and what sort of things it can and should do. Here's an example:
+
+![](http://pvt.albertsm.it/ui/Otto2-11.png)
+
+So the main screen would be on the left, but if you turn all the encoders, it will go all weird like the image on the right. 
+
+***
+
 
 If you have any questions at all, feel free to hop by in the Otto Discord channel. I'll be there.
 
 ***
 
-### Examples.
+## Examples.
 
 Here's some examples, so you can kind of catch the drift.
 ![](http://pvt.albertsm.it/ui/Otto2-02.jpg)
