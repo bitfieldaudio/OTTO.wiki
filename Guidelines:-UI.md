@@ -112,9 +112,30 @@ If you have any questions at all, feel free to hop by in the Otto Discord channe
 
 Here's some examples, so you can kind of catch the drift.
 ![](http://pvt.albertsm.it/ui/Otto2-02.jpg)
+> Above you see the _Sacred Geometry_. It's a yet to be produced synthesizer.
+> You get to move around the points, which make the lines go to weird constructions.
+
 ![](http://pvt.albertsm.it/ui/Otto2-03.jpg)
+> Above you see the _Hurricane_. Also a yet to be produced synthesizer.
+> You get to move different 'circles' up and down, while they keep revolving around their axes.
+
 ![](http://pvt.albertsm.it/ui/Otto2-05.jpg)
+> Above you see the _Bainrows_. A yet to be created Effect.
+> You get to move different lines, so they go all squiggly.
+
 ![](http://pvt.albertsm.it/ui/Otto2-06.jpg)
+> Above you see the _Cleopatra_ (I just made that up). Not sure, this could be some kind of EQ.
+> It basically is 3 pyramids/triangles stacked, and you can size them up individually.
+
 ![](http://pvt.albertsm.it/ui/Otto2-07.jpg)
+> Above you see a sequencer. It's not made yet, but it will be a step sequencer. I think. 
+> You get to adjust the amount of lines (steps), and probably some other controls. Haven't decided on that yet.
+> Sequencer are very welcome additions.
+
 ![](http://pvt.albertsm.it/ui/Otto2-09.jpg)
+> Above you see the _(not sure)_ (actually not sure of the name). It's Thibault's RingMod.
+> It's a sun going down into a lake, and you can move up and down the sun, and you control the ripples of the water. Then you can also (re)size the entire thing.
+
 ![](http://pvt.albertsm.it/ui/Otto2-10.jpg)
+> Above you see the _Black Hole_ (I just made that up). It's a reverb.
+> You get to size the rings, size the whole UI, add more lines, and change the distance between the portals.
