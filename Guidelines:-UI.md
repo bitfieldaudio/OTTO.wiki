@@ -10,6 +10,10 @@ If you feel like changing things up, that’s fine. This is an open source proje
 
 Right, here we go.
 
+## Size.
+
+You'll be working with 320*240 as screen dimension. That's our resolution.
+
 ## Quirck.
 
 If you are familiar with the OP-1, you will probably know that one of the charms the device has, is its quircky visuals and animations. Giving a beat more punch, by displaying a boxer with a glove, who is ready to give a punch. What’s not to like?
