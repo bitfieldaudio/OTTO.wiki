@@ -80,7 +80,9 @@ $ tar xvf clang*
 $ cd clang*
 $ sudo cp -Rv * /usr/local/
 $ echo 'export CXX=clang++ CC=clang' >> ~/.bashrc
+$ source ~/.bashrc
 ```
+The last two lines are crucial for the OTTO to compile, and for some reason people seem to forget it :)
 
 ### 2. Installing cmake 3.12.0 from the sources
 
@@ -106,6 +108,7 @@ The default jack binary, available in the apt repos, requires dbus, which only r
 
 ```bash
 $ sudo apt-get install libasound2-dev libjack-jackd2-dev
+$ cd ~/dl
 $ git clone git://github.com/jackaudio/jack2.git 
 $ cd jack2
 $ ./waf configure --alsa --prefix=/usr --libdir=/usr/lib/arm-linux-gnueabihf
@@ -124,13 +127,10 @@ $ sudo mandb
 
 ### 5. Cloning the OTTO repo and building
 
-Note: you may have to [create ssh keys](https://help.github.com/articles/generating-a-new-ssh-key-and-adding-it-to-the-ssh-agent/) and [add them to your github account](https://help.github.com/articles/adding-a-new-ssh-key-to-your-github-account/)
-
 ```bash
-$ git clone git@github.com:topisani/OTTO.git
+$ cd ~/dl
+$ git clone https://github.com/topisani/OTTO
 $ cd OTTO
-$ git checkout develop-topisani
-$ rm external/src/gl3w.c
 $ cmake -DOTTO_BOARD=rpi-proto-1 -DOTTO_USE_LIBCXX=ON .
 $ make
 ```
