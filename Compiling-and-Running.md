@@ -146,13 +146,7 @@ $ bin/otto
 
 1. Install the runtime dependencies.
    ```shell
-   apt install jackd\
-   libjack-jackd2-dev\
-   libxrandr-dev\
-   libxinerama-dev\
-   libxcursor-dev\
-   libgl1-mesa-dev\
-   libxi-dev -y
+   apt install jackd libjack-jackd2-dev libxrandr-dev libxinerama-dev libxcursor-dev libgl1-mesa-dev libxi-dev
    ```
 
 2. The OTTO complies with gcc-7.2 or clang-5.0. If you don't have g++-7.2 or clang-5.0, google how to get it for your specific version.
