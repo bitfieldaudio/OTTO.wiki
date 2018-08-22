@@ -5,7 +5,7 @@ The signal flow is currently like this:
 **Sequencer -> Instrument -> Audio Effect 1 -> Audio Effect 2**
 Where all but the instrument can also be a simple bypass. The instrument can so far only be a synthesizer, but drum engine and sampling capabilities will follow.
 
-The instrument must take midi input and output **stereo** audio
+The instrument must take midi input and output **mono** audio
 
 The audio effects must be in **stereo**, both for in- and output.
 
