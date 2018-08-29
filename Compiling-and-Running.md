@@ -246,7 +246,7 @@ Currently, noone has successfully built the OTTO on windows, but the work requir
 
 1. To run the test set:
    ```shell
-   ./bin/tests
+   ./bin/test
    ```
 
 2. To recompile OTTO:
