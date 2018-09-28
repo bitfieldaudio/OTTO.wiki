@@ -8,6 +8,24 @@ These are the keybindings currently emulating the hardware buttons when compiled
 | W           | +Blue Encoder       | S                   | -Blue Encoder       |
 | E           | +White Encoder      | D                   | -White Encoder      |
 | R           | +Green Encoder      | F                   | -Green Encoder      |
+| 1           | Sequencer           | 2                   | Synth               |
+| 3           | Envelope            | 4                   | Audio Effect        |
+| Space       | Play                | Z                   | Record              |
+| M(momentary)| Master Volume       | Shift (mod)         | Change engine       |
+| Alt (mod)   | Engage midi-keys (QWERTY row and number row)
+
+
+
+# OLD Keybindings
+These are the keybindings currently emulating the hardware buttons when compiled with `-DOTTO_BOARD=desktop`:
+
+| Key         | Action              | Key                 | Action              |
+|-------------|---------------------|---------------------|---------------------|
+| Ctrl        | (mod) Encoder Click |                     |                     |
+| Q           | +Red Encoder        | A                   | -Red Encoder        |
+| W           | +Blue Encoder       | S                   | -Blue Encoder       |
+| E           | +White Encoder      | D                   | -White Encoder      |
+| R           | +Green Encoder      | F                   | -Green Encoder      |
 | Left Arrow  | Rewind              | Shift + Left Arrow  | Skip Rewind         |
 | Right Arrow | Forward             | Shift + Right Arrow | Skip Forward        |
 | Space       | Play                | Z                   | Record              |
