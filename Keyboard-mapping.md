@@ -9,7 +9,8 @@ These are the keybindings currently emulating the hardware buttons when compiled
 | E           | +White Encoder      | D                   | -White Encoder      |
 | R           | +Green Encoder      | F                   | -Green Encoder      |
 | 1           | Sequencer           | 2                   | Synth               |
-| 3           | Envelope            | 4                   | Audio Effect        |
+| 3           | Envelope            | 4                   | Playmodes           |
+| 5           | Audio Effect
 | Space       | Play                | Z                   | Record              |
 | M(momentary)| Master Volume       | Shift (mod)         | Change engine       |
 | Alt (mod)   | Engage midi-keys (QWERTY row and number row)
