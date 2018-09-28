@@ -17,7 +17,7 @@ These are the keybindings currently emulating the hardware buttons when compiled
 
 
 # OLD Keybindings
-These are the keybindings currently emulating the hardware buttons when compiled with `-DOTTO_BOARD=desktop`:
+These are old keybindings.
 
 | Key         | Action              | Key                 | Action              |
 |-------------|---------------------|---------------------|---------------------|
