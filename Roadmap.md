@@ -10,7 +10,7 @@
 * 8 save slots which save the state of the entire system. A save button lets you choose the slot to save in. Saves are only performed when you take the action.
 
 
-when all of that is implemented, we have laid the foundation of everything we want the OTTO to be able to do. On top of that, stuff like parameter locking, recording of samples, variable-length sequences etc. can all be built, while the hardware and the general interaction model stays the same
+When all of that is implemented, we have laid the foundation of everything we want the final OTTO to be able to do. On top of that, stuff like parameter locking, recording of samples, variable-length sequences etc. can all be built, while the hardware and the general interaction model stays the same
 
 # Hardware
 After a long back and forth, we decided we want the official/officially supported hardware, to be hand-solderable and largely based on off-the-shelf components.
