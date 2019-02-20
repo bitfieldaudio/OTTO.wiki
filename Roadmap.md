@@ -13,14 +13,9 @@
 When all of that is implemented, we have laid the foundation of everything we want the final OTTO to be able to do. On top of that, stuff like parameter locking, recording of samples, variable-length sequences etc. can all be built, while the hardware and the general interaction model stays the same
 
 # Hardware
-After a long back and forth, we decided we want the official/officially supported hardware, to be hand-solderable and largely based on off-the-shelf components.
-
-This means, for the PCB's, we want to do
-
-3 10x10cm PCBs, since those cost like 1$/piece
-Minimal features, mainly meaning no battery management, since that can be done with stuff like a powerboost.
-No SMD, all hand solderable
-Tactile switches
-the FE-PI DAC, probably an arduino for the keyboard matrix/encoders/LED's, a header for the raspberry pi
-
-No, this is not the sexy, "finished product" we maybe have been dreaming about, but i think its a lot more in the OTTO spirit, and it has its advantages. Mainly its very easy for anyone to order the PCBs and assemble it, and it can be done for < 100€ including the rPi and everything.
+Small summary of the current plan:
+**OTTOdiy**: A hand solderable PCB with a raspberry pi, a MCU board, a DAC and a few other off the shelf boards.
+Features:
+ Midi in/out, audio in/out, 4 encoders, Sequencer LEDs, lots of function buttons (small tactile switches), piano-keys (big tactile switches), battery and a 2.8" IPS display
+Status:
+ first board is designed, we're getting close to ordering a few prototype boards, but it will probably need a few revisions before we'll get it to work. And then theres still a lot of work before the software will actually run on that board
