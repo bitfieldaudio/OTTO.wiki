@@ -24,9 +24,12 @@ Now, there are no rules to the amount of quirck in the Otto, really. However, in
 
 ## Font
 
-We **had** created a special font for the Otto, conveniently called ‘Otto’. 
-We'll probably leave this font, and pick/create another at a point in the future.
-Therefor, everything that is written below here used to be relevant in the past, but you can ignore it for now:
+We picked a font! Yay! We're using Roboto for the Otto now. 
+I'll write up more details on this later.
+
+> We **had** created a special font for the Otto, conveniently called ‘Otto’. 
+> We'll probably leave this font, and pick/create another at a point in the future.
+> Therefor, everything that is written below here used to be relevant in the past, but you can ignore it for now:
 
 > There’s 4 versions:
 > * Light
