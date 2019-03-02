@@ -1,6 +1,6 @@
 # Otto General Design Ruleset 
 
-(version 0.2, 07-08-2018)
+(version 0.3, 02-03-2019)
 
 Hi! 
 Albert here.
@@ -25,24 +25,10 @@ Now, there are no rules to the amount of quirck in the Otto, really. However, in
 ## Font
 
 We picked a font! Yay! We're using Roboto for the Otto now. 
-I'll write up more details on this later.
+For 'normal' text, we use a 22 point Roboto, Medium weight. 
+For 'digits' text, we use a 42 point Roboto, Medium weight.
 
-> We **had** created a special font for the Otto, conveniently called ‘Otto’. 
-> We'll probably leave this font, and pick/create another at a point in the future.
-> Therefor, everything that is written below here used to be relevant in the past, but you can ignore it for now:
-
-> There’s 4 versions:
-> * Light
-> * Regular
-> * Bold
-> * Monospace
-
-> Now, obviously the different weights have different uses. 
-> Light is used when letters are displayed at a large size, for instance on the metronome screen, or the mixer screen.
-> Regular is used anywhere it fits, really. Most of the text looks great in this weight. Personally, I find that if the letters have to be displayed at a really small size, Bold works best. It seems to give the best thickness and level of detail to the letters to make them readable no matter how small you make it.
-
-> Now, last but not least, Monospace. 
-> Monospace is used for everything that contains just the numbers. This is to ensure the letters always stay in place. For instance, the timer on the tapedeck is a monospace. To explain it in a quick sense: a number is placed in a sort of rectangle when creating the font. In the monospace, each rectangle has the same dimensions (whereas in a normal font, the 1 would be more narrow than for instance the 4). This way you can keep the numbers tidy, even when they jump from a narrow 11, to a more wide 22, to a higher (and wider) number such as 154.
+For the 'normal' text, so far I've only used lowercase characters (even for the first letter. no capitals at all).
 
 ## Shapes
 
