@@ -1,4 +1,4 @@
-The OTTO is written in bleeding edge C++17 and is confirmed to run on the following OS and compilers:
+The OTTO is written in C++17 and is confirmed to run on the following OS and compilers:
 * Arch Linux - Clang and GCC
 * Ubuntu 17.04 - Clang and GCC
 * Ubuntu 14.04 - Clang and GCC
@@ -13,8 +13,6 @@ Additionally, it is [tested continuously](https://travis-ci.org/topisani/OTTO) o
 
 Since the OTTO is written in C++17, you need a new compliant C++ compiler. This basically means `clang >= 5.0` or `GCC >= 7.2`. For the same reason, you will need `cmake >= 3.8`.
 
-The OTTO builds most of its dependencies itself, so all you really need to install is [jack](http://jackaudio.org), and on some platforms the dependencies of [glfw](https://github.com/glfw/glfw), which is used for window creations and user input integration.
-
 Please read first the OS specific instructions ( [Linux](#linux), [OSX](#osx) ) on how to install the dependencies, and finally the [Build and run the OTTO](#build) below. We also have some [hints for developers](#developer) and a [Troubleshoot](#troubleshoot) section.
 
 
@@ -23,6 +21,8 @@ Please read first the OS specific instructions ( [Linux](#linux), [OSX](#osx) ) 
 You should be able to adapt the debian/ubuntu specific instructions below to your distro. If you do so, feel free to write up a guide and put it here.
 
 ## On Raspbian Lite
+
+**NOTE: Do not follow these instructions to set up a new OTTO. Use the latest preinstalled image in the releases section on github**
 
 The OTTO-prototype-1 runs on a Raspberry Pi-3. The following instructions run you through the process of getting OTTO to run on it.
 
@@ -102,22 +102,7 @@ PLEASE NOTE: `./boostrap` and building on the Raspberry Pi takes a looooong time
 $ ./bootstrap && sudo make && sudo make install
 ```
 
-### 3. Installing Jack from the sources
-
-The default jack binary, available in the apt repos, requires dbus, which only runs in an x server. In order to use jack, we need to recompile it from the sources.
-
-```bash
-$ sudo apt-get install libasound2-dev libjack-jackd2-dev
-$ cd ~/dl
-$ git clone git://github.com/jackaudio/jack2.git 
-$ cd jack2
-$ ./waf configure --alsa --prefix=/usr --libdir=/usr/lib/arm-linux-gnueabihf
-$ ./waf
-$ sudo ./waf install
-$ sudo rm /usr/bin/jackdbus
-```
-
-## 4. Updating man to include jack's and clang's man pages
+## 3. Updating man to include clang's man pages
 
 ```bash
 $ sudo mandb
@@ -146,7 +131,7 @@ $ bin/otto
 
 1. Install the runtime dependencies.
    ```shell
-   apt install jackd libjack-jackd2-dev libxrandr-dev libxinerama-dev libxcursor-dev libgl1-mesa-dev libxi-dev
+   apt install libasound2-dev libxrandr-dev libxinerama-dev libxcursor-dev libgl1-mesa-dev libxi-dev
    ```
 
 2. The OTTO complies with gcc-7.2 or clang-5.0. If you don't have g++-7.2 or clang-5.0, google how to get it for your specific version.
@@ -185,13 +170,7 @@ Open a terminal and run the following commands:
    xcode-select --install
    ```
 
-3. Install jack2 from http://jackaudio.org/downloads/ . (at the moment the homebrew version is too old). To enable audio and midi support, change the content of the file `~/.jackdrc` to:
-   ```shell
-   # file ~/.jackdrc
-   /usr/local/bin/jackd -Xcoremidi -dcoreaudio -r48000 -p1024
-   ```
-
-4. install the dependencies and prepare your environment:
+3. install the dependencies and prepare your environment:
    ```shell
    # Install dependencies (cmake 3.8+ and clang 5.0 and git)
    brew install llvm cmake git
@@ -226,40 +205,37 @@ Currently, noone has successfully built the OTTO on windows, but the work requir
 
 2. Configure the build:
    the following command will print a lot of lines. If your setup is correct you should see a line with `The CXX compiler identification is Clang 5.0.0 `.
-   You can pass a couple of configure options to cmake, to see a list, run `cmake -LH`. For example, to disable the debug ui, configure otto with `cmake . -DOTTO_DEBUG_UI=OFF`
+   You can pass a couple of configure options to cmake, to see a list, run `cmake -LH`. For example, to disable the debug ui, configure otto with `cmake .. -DOTTO_DEBUG_UI=OFF`
    ```shell
-   cmake .
+   mkdir build
+   cd build
+   cmake ..
+   cd ..
    ```
 
 3. Build
    If cmake ran correctly, you should now be able to simply run 
    ```shell
-   make
+   cmake --build build
    ```
 
 4. Start OTTO in the root of the git clone. In case you compiled OTTO in another directory (f.ex. build), make sure you still run it from the root of the clone, since it depends on the `data` folder at runtime.
    ```shell
-   ./bin/otto
+   build/bin/otto
    ```
 
 # <a name="developer"></a> Hints for developers
 
 1. To run the test set:
    ```shell
-   ./bin/test
+   build/bin/test
    ```
 
 2. To recompile OTTO:
-   Normally it's enough to run `make` again, but sometimes (for example when you add new files) you have to run `cmake .` again. When you do so, make sure the correct environment variables are set. If something has really gone wrong with cmake, you can clear its cache by running 
+   Normally it's enough to run `make` again, but sometimes (for example when you add new files) you have to run `cmake ..` from `build` again. When you do so, make sure the correct environment variables are set. If something has really gone wrong with cmake, you can clear its cache by running 
    ```shell
-   rm -rf CMakeFiles CMakeCache.txt
+   rm -rf build/CMakeFiles build/CMakeCache.txt
    ```
-
-3. normally jackd messages are filling up the terminal window. if you want to prevent it, run jackd in another terminal window. You can run with the arguments defined in ~/.jackdrc :
-   ```shell
-   source ~/.jackdrc
-   ```
-
 
 # <a href name="troubleshoot"></a> Troubleshoot
 
