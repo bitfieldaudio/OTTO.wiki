@@ -3,7 +3,7 @@ These are the keybindings currently emulating the hardware buttons when compiled
 
 | Key         | Action              | Key                 | Action              |
 |-------------|---------------------|---------------------|---------------------|
-| Ctrl        | (mod) Encoder Click |                     |                     |
+| Ctrl        | (mod) Encoder Click | Shift (mod)         | Alternate enc. or engine selection|
 | Q           | +Red Encoder        | A                   | -Red Encoder        |
 | W           | +Blue Encoder       | S                   | -Blue Encoder       |
 | E           | +White Encoder      | D                   | -White Encoder      |
