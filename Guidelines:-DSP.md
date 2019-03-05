@@ -8,7 +8,7 @@ Where all but the instrument can also be a simple bypass. The instrument is a gr
 The instrument must take midi input and output **mono** audio
 
 The audio effects must be **mono** in and **stereo** out
-Apart from these fundamental requirements, both must also adhere to the OTTO design. This means that the number of user-adjustable parameters are kept minimal, preferably at **4**, one for each encoder.
+Apart from these fundamental requirements, both must also adhere to the OTTO design. This means that the number of user-adjustable parameters are kept minimal, preferably at **4**, one for each encoder. Each encoder can adjust multiple internal parameters in the engine.
 
 ## Audio effects
 As mentioned: They should be mono in, stereo out. Have 4 adjustable parameters. The process() function processes an entire slice of audio (some ~256 samples). An important thing to note is that as little computation as possible should be done in this loop. We therefore equip the user-adjustable parameters with on_change handlers that can change derived values. An example could be a filter frequency. To the other threads, this parameter goes simply from 0 to 1, but the actual frequency derived from this value might require a few multiplies or an expensive exp() calculation. To keep this only on the audio thread and only when needed, we use these event handlers.  
