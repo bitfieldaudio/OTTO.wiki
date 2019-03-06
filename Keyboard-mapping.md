@@ -1,5 +1,5 @@
 # Keybindings
-These are the keybindings currently emulating the hardware buttons when compiled with `-DOTTO_BOARD=desktop`:
+These are the keybindings currently emulating the hardware buttons when compiled with `-DOTTO_BOARD=desktop` (the default):
 
 | Key         | Action              | Key                 | Action              |
 |-------------|---------------------|---------------------|---------------------|
@@ -13,3 +13,5 @@ These are the keybindings currently emulating the hardware buttons when compiled
 | 5           | Audio Effect 1      | 6                   | Audio Effect 2      |
 | 7 (momentary)| Sends (to audio effects)| M(momentary)| Master Volume |
 | Alt (mod)   | Engage midi-keys (QWERTY row and number row)| Space       | Play                
+
+Shift + 1,2, 5 or 6 will open the engine selection screens.
