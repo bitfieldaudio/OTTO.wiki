@@ -1,6 +1,6 @@
 # Otto General Design Ruleset 
 
-(version 0.3, 02-03-2019)
+(version 0.4, 07-03-2019)
 
 Hi! 
 Albert here.
@@ -16,11 +16,7 @@ You'll be working with 320*240 as screen dimension. That's our resolution.
 
 ## Quirck.
 
-If you are familiar with the OP-1, you will probably know that one of the charms the device has, is its quircky visuals and animations. Giving a beat more punch, by displaying a boxer with a glove, who is ready to give a punch. What’s not to like?
-
-Now, there are no rules to the amount of quirck in the Otto, really. However, in my (Albert's) opinion it’s good to keep the quirck down to a minimum where it’s at a level where it’s clear to understand what you’re trying to say with given metaphor/abstraction, while still giving enough information and reference to visually understand what’s going on. I also think it’s important to realise that that’s the main goal for the graphics: to understand what you are changing, by simply looking at the visual.
-
-##
+There are no rules to the amount of quirck in the Otto, really. However, in my (Albert's) opinion it’s good to keep the quirck down to a minimum where it’s at a level where it’s clear to understand what you’re trying to say with given metaphor/abstraction, while still giving enough information and reference to visually understand what’s going on. I also think it’s important to realise that that’s the main goal for the graphics: to understand what you are changing, by simply looking at the visual.
 
 ## Font
 
@@ -38,17 +34,17 @@ Shapes are rarely ever just filled with a colour. When they are, they are except
 
 ### Rounded Corners
 
-Whilst the OP-1 uses hard corners that arent rounded, we do. It makes everything look a bit more smooth. There’s not a specific amount that is used, it depends what looks good on the object you’re making. Just try and make sure that nothing looks too ‘sharp’, but everything stays clean and polished/smooth.
+Having rounded corners makes everything look a bit more smooth. There’s not a specific amount that is used, it depends what looks good on the object you’re making. Just try and make sure that nothing looks too ‘sharp’, but everything stays clean and polished/smooth.
 
 ## Lines
 
-Currently almost every line used in Otto is a 6.0 (pt) thickness line. Why is this? Simple. A 2.0 line was simply too thin, we feared that this would be too ‘fragile’ on any display used for the Otto in the future. Make sure everything keeps having a clean look, not a cluttered mess.
+Every line used in Otto is a 6.0 (pt) thickness line. Why is this? Simple. A 2.0 line was simply too thin, we feared that this would be too ‘fragile’ on any display used for the Otto in the future. Make sure everything keeps having a clean look, not a cluttered mess.
 
 One other thing worth mentioning is that all lines in Otto have rounded endcaps. 
 
 ## Dotted Lines / Grids
 
-According to Topisani, dotted lines are hard to code. So, unless you’re some kind of code wizard, try to avoid these or try to flatten them so that they’re individual objects. 
+According to Tobias, dotted lines are hard to code. So, unless you’re some kind of code wizard, try to avoid these or try to flatten them so that they’re individual objects. 
 
 ## Use of Colour
 
@@ -60,11 +56,10 @@ With Otto we’re trying to use a default set of colours, to give the style a re
 * Yellow
 * Red
 
-If you want to use other colours than the ones used in Otto, that’s fine. Do however make sure the colours fit together, as we really value this at Otto. We might ask you to try the default colours though, again, uniformity is the goal here. (very contradictory, i know).
-
 ## Background
 
-I wasn’t sure if I had to really list this, but still, here we go: The background is always black. No exceptions.
+I wasn’t sure if I had to really list this, but still, here we go: 
+The background is always black. No exceptions.
 
 ## Canvas
 
@@ -87,8 +82,13 @@ It really helps if you use your imagination, and think of where you want this UI
 
 So the main screen would be on the left, but if you turn all the encoders, it will go all weird like the image on the right. 
 
-***
+## Adaptation
 
+I do want to mention that it may happen that a dev will base things on your concept/idea/design, possibly taking it further, or adapting your design. Please take into consideration that this is for the better of the project. It greatly improves the time spent on discussing ideas and explaining your views and ideas of another design.
+
+In extent, I want to mention that this is also something that is usual for people who do the coding part for this project: They will upload their code, and Tobias (or another dev) will review it, use the bits that are good, and comment/adapt the bits that could be changed or need some work.
+
+***
 
 If you have any questions at all, feel free to hop by in the Otto Discord channel. I'll be there.
 
