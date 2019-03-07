@@ -84,7 +84,7 @@ So the main screen would be on the left, but if you turn all the encoders, it wi
 
 ## Adaptation
 
-I do want to mention that it may happen that a dev will base things on your concept/idea/design, possibly taking it further, or adapting your design. Please take into consideration that this is for the better of the project. It greatly improves the time spent on discussing ideas and explaining your views and ideas of another design.
+I do want to mention that it may happen that a dev will base things on your concept/idea/design, possibly taking it further, or adapting your design. Please take into consideration that this is for the better of the project. It greatly improves the workflow, and decreases time spent on discussing ideas and explaining your views and ideas of another design.
 
 In extent, I want to mention that this is also something that is usual for people who do the coding part for this project: They will upload their code, and Tobias (or another dev) will review it, use the bits that are good, and comment/adapt the bits that could be changed or need some work.
 
