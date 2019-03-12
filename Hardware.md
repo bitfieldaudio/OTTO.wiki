@@ -38,3 +38,5 @@ But right now, our main goal is to have **OTTO**_diy_ running with the ready to 
 # Far Future
 We also have vague ideas to offer a version of **OTTO** called **OTTO**_pro_, which would have an extended feature list in an even smaller case. This version would then not be that easy to manufacture, as it would have a custom machined aluminium case and custom molded silicone pads, as well as require professional PCB manufacturing and other custom parts.
 Until now there are only very rough ideas and sketches, and it is not even sure an **OTTO**_pro_ will ever come to life, so we ask you to have a look at **OTTO**_diy_ if you are interested in **OTTO**.
+
+Spatz
