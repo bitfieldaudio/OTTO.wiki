@@ -1,3 +1,5 @@
+
+***
 As of now, there is no recommended hardware design for the **OTTO** yet. The main developers are currently working on a first hardware version, and after testing the boards thoroughly (and fixing all the bugs found), this hardware version will be released, so users can build their own **OTTO**. We decided to go this route as we do not want users to order or manufacture parts that may have bugs, thus making them have a bad first experience with their first **OTTO**.
 # **OTTO**_diy_
 The main goal for the first hardware version of **OTTO** is to make **OTTO** available to as many people as possible, and at the same time have a common hardware base that is tested and offers everything **OTTO** needs to work. Thus we decided to rely heavily on parts and subcomponents that are readily and easily available through international sellers like AliExpress etc.
@@ -38,5 +40,7 @@ But right now, our main goal is to have **OTTO**_diy_ running with the ready to 
 # Far Future
 We also have vague ideas to offer a version of **OTTO** called **OTTO**_pro_, which would have an extended feature list in an even smaller case. This version would then not be that easy to manufacture, as it would have a custom machined aluminium case and custom molded silicone pads, as well as require professional PCB manufacturing and other custom parts.
 Until now there are only very rough ideas and sketches, and it is not even sure an **OTTO**_pro_ will ever come to life, so we ask you to have a look at **OTTO**_diy_ if you are interested in **OTTO**.
+
+***
 
 Spatz
