@@ -14,4 +14,4 @@ These are the keybindings currently emulating the hardware buttons when compiled
 | 7 (momentary)| Sends (to audio effects)| M(momentary)| Master Volume |
 | Alt (mod)   | Engage midi-keys (QWERTY row and number row)| Space       | Play                
 
-Shift + 1,2, 5 or 6 will open the engine selection screens.
+Shift + 1,2, 5 or 6 will open the engine selection screens. In these screens, a green encoder click will create a new preset from the current settings.
