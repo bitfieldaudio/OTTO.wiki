@@ -182,7 +182,7 @@ Open a terminal and run the following commands:
    export CC=clang
    export CXX=clang++
    export CXXFLAGS="-I/usr/local/opt/llvm/include -I/usr/local/include"
-   export LDFLAGS="-L/usr/local/lib $(brew info llvm | grep LDFLAGS= | cut -d = -f 2 | tr '"' ' ')"
+   export LDFLAGS="-L/usr/local/lib $(brew info llvm | grep LDFLAGS= | cut -d = -f 2 | tr '"' ' ' | head -1 )"
 
    # To confirm that you've exported these variables correctly, call
    $CXX --version
