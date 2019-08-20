@@ -30,7 +30,7 @@ For the 'normal' text, so far I've only used lowercase characters (even for the 
 
 Shapes! There’s loads of them in the Otto. What is generally done with the shapes is that when they intersect with another one, you try to give them some space. It’s a bit like giving the other intersecting shape another black outline, so that the other line has a bit more air to breathe.
 
-Shapes are rarely ever just filled with a colour. When they are, they are exceptions. Don't feel force to make everything without a fill though, if it makes sense to use a fill, use it. Shapes that have to have a fill as a colour, as ought to be filled with lines instead. See the Lines explanation for more details.
+Shapes are rarely ever just filled with a colour. When they are, they are exceptions. Don't feel forced to make everything without a fill though, if it makes sense to use a fill, use it. Shapes that have to have a fill as a colour, as ought to be filled with lines instead. See the Lines explanation for more details.
 
 ### Rounded Corners
 
@@ -64,7 +64,7 @@ The background is always black. No exceptions.
 ## Canvas
 
 I use this plugin to export from Adobe Illustrator to HTML Canvas.
-[Click here.](https://github.com/mikeswanson/Ai2Canvas)
+[Pre-compiled plugins](https://blog.mikeswanson.com/ai2canvas) are the easiest to use. If you want to compile it yourself, [click here.](https://github.com/mikeswanson/Ai2Canvas).
 
 ## Encoders / parameters
 
