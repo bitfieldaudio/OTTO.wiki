@@ -20,113 +20,6 @@ Please read first the OS specific instructions ( [Linux](#linux), [OSX](#osx) ) 
 
 You should be able to adapt the debian/ubuntu specific instructions below to your distro. If you do so, feel free to write up a guide and put it here.
 
-## On Raspbian Lite
-
-**NOTE: Do not follow these instructions to set up a new OTTO. Use the latest preinstalled image in the releases section on github**
-
-The OTTO-prototype-1 runs on a Raspberry Pi-3. The following instructions run you through the process of getting OTTO to run on it.
-
-### Prerequisites
-
--   Flash Raspbian Lite on an SD card (e.g. with Etcher)
-    
--   Log in with default login: pi, password: raspberry
-    
--   Change the password with `sudo raspberry-config`
-    
--   Update the kernel with:
-    
-    ```bash
-    $ sudo rpi-update
-    $ sync
-    $ sudo reboot
-    ```
-    
--   Update the packages with
-    
-    ```bash
-    $ sudo apt-get update && sudo apt-get upgrade
-    ```
-    
--   Make sure your DAC is connected, and working. You can test it with
-    
-    ```bash
-    $ speaker-test -c 2
-    ```
-    
-    Ideally, you should see *something similar to the example* when you run the two following commands:
-    ```bash
-    $ aplay -l
-    **** List of PLAYBACK Hardware Devices ****
-     card 0: Audio[Fe-Pi Audio], device 0: Fe-Pi HiFi sgtl5000-0 []
-    Subdevices: 1/1
-    Subdevice #0: subdevice #0
-    ```    
-    ```bash
-    $ arecord -l
-    **** List of CAPTURE Hardware Devices ****
-    card 0: Audio[Fe-Pi Audio], device 0: Fe-Pi HiFi sgtl5000-0 []
-    Subdevices: 1/1
-     Subdevice #0: subdevice #0
-    ```
-
-
-### 1. Installing clang6 from precompiled binaries
-
-```bash
-$ mkdir dl && cd dl
-$ wget http://releases.llvm.org/6.0.0/clang+llvm-6.0.0-armv7a-linux-gnueabihf.tar.xz
-$ tar xvf clang*
-$ cd clang*
-$ sudo cp -Rv * /usr/local/
-$ echo 'export CXX=clang++ CC=clang' >> ~/.bashrc
-$ source ~/.bashrc
-```
-The last two lines are crucial for the OTTO to compile, and for some reason people seem to forget it :)
-
-### 2. Installing cmake 3.12.0 from the sources
-
-```bash
-$ cd ~/dl
-$ wget https://cmake.org/files/v3.12/cmake-3.12.0-rc1.tar.gz
-$ tar xvf cmake*
-$ cd cmake*
-$ ./bootstrap
-$ sudo make
-$ sudo make install
-```
-
-PLEASE NOTE: `./boostrap` and building on the Raspberry Pi takes a looooong time, so if you're feeling lucky, you can run the following, and go for a walk:
-
-```bash
-$ ./bootstrap && sudo make && sudo make install
-```
-
-## 3. Updating man to include clang's man pages
-
-```bash
-$ sudo mandb
-```
-
-// TODO: find how to install cmake's man pages as well
-
-### 5. Cloning the OTTO repo and building
-
-```bash
-$ cd ~/dl
-$ git clone https://github.com/topisani/OTTO
-$ cd OTTO
-$ cmake -DOTTO_BOARD=rpi-proto-1 -DOTTO_USE_LIBCXX=ON .
-$ make
-```
-
-### 6. Launching OTTO
-
-```bash
-$ boards/rpi-proto-1/doc/jackstart.sh
-$ bin/otto
-```
-
 ## Debian / Ubuntu
 
 1. Install the runtime dependencies.
@@ -134,26 +27,26 @@ $ bin/otto
    apt install libasound2-dev libxrandr-dev libxinerama-dev libxcursor-dev libgl1-mesa-dev libxi-dev
    ```
 
-2. The OTTO complies with gcc-7.2 or clang-5.0. If you don't have g++-7.2 or clang-5.0, google how to get it for your specific version.
+2. The OTTO complies with gcc >= 9 or clang >= 9. If you don't have any of thse, google how to get it for your specific distro version.
    ```shell
-     apt install gcc-7.2
-   # apt install clang-5.0
+     sudo apt install gcc-9
+   # sudo apt install clang-9
    ```
    Remember to set these environment variables to the correct paths, so cmake picks up the right compiler.
    ```shell
-     export CC=gcc-7.2 CXX=g++-7.2
-   # export CC=clang-5.0 CXX=clang++-5.0
+     export CC=gcc-9 CXX=g++-9
+   # export CC=clang-8 CXX=clang++-8
    ```
    Those of course have to be set in every new shell you open, so consider adding them to your `~/.profile`
 
-3. You will also need cmake 3.8 or above, get it [from the official site](https://cmake.org/download/) for now
+3. You will also need cmake 3.12 or above, get it [from the official site](https://cmake.org/download/) for now
 
 4. Move on to [build and run the OTTO](#build)
 
 
 # <a name="osx"></a>OSX
 
-On OSX, you need at least clang 5.0, with its corresponding `libc++` implementation. You can install it from source, or using a package manager like [homebrew](https://brew.sh/) or [macports](https://www.macports.org/).
+On OSX, you need at least clang 9, with its corresponding `libc++` implementation. You can install it from source, or using a package manager like [homebrew](https://brew.sh/) or [macports](https://www.macports.org/).
 
 
 ## Get dependencies using Homebrew
@@ -172,7 +65,7 @@ Open a terminal and run the following commands:
 
 3. install the dependencies and prepare your environment:
    ```shell
-   # Install dependencies (cmake 3.8+ and clang 5.0 and git)
+   # Install dependencies (cmake 3.12+ and clang 9 and git)
    brew install llvm cmake git
 
    # add llvm/clang to your PATH:
@@ -187,13 +80,13 @@ Open a terminal and run the following commands:
    # To confirm that you've exported these variables correctly, call
    $CXX --version
 
-   # You should see something like clang version 5.0.0
+   # You should see something like clang version 9.x.x
    ```
 5. Move on to [build and run the OTTO](#build)
 
 # <a name="windows"></a> Windows
 
-Currently, noone has successfully built the OTTO on windows, but the work required to do so _should_ be minimal. Once again, feel free to take a stab at this
+Currently, no one has successfully built the OTTO on windows, but the work required to do so _should_ be minimal. Once again, feel free to take a stab at this
 
 # <a name="build"></a> Build and run the OTTO (for all OS')
 
@@ -232,7 +125,7 @@ Currently, noone has successfully built the OTTO on windows, but the work requir
    ```
 
 2. To recompile OTTO:
-   Normally it's enough to run `make` again, but sometimes (for example when you add new files) you have to run `cmake ..` from `build` again. When you do so, make sure the correct environment variables are set. If something has really gone wrong with cmake, you can clear its cache by running 
+   Normally it's enough to run `cmake --build build` again, but sometimes (for example when you add new files) you have to run `cmake ..` from `build` again. When you do so, make sure the correct environment variables are set. If something has really gone wrong with cmake, you can clear its cache by running 
    ```shell
    rm -rf build/CMakeFiles build/CMakeCache.txt
    ```
@@ -250,4 +143,4 @@ Currently, noone has successfully built the OTTO on windows, but the work requir
    OpenGL version string: 2.1 Mesa 10.1.3
    OpenGL shading language version string: 1.20
    ```
-   Here the supported OpenGL version is 2.1. The current OTTO graphics implementation needs an OpenGL Version of 3.3 or more. Try to update your graphic card driver. If thats not possible, take a look at adapting/rewriting [glfw-impl.cpp](https://github.com/topisani/OTTO/blob/master/src/core/ui/glfw-impl.cpp)for your driver, and submit a pull request!
+   Here the supported OpenGL version is 2.1. The current OTTO graphics implementation needs an OpenGL Version of 3.3 or more. Try to update your graphic card driver.
