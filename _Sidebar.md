@@ -6,4 +6,3 @@
     * [[UI | Guidelines:-UI]]
     * Code
     * [[DSP | Guidelines:-DSP]]
-* [[Notes]]
