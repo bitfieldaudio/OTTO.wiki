@@ -1,6 +1,5 @@
 * [[Home]]
 * [[Compiling and Running | Compiling-and-Running]]
-* [[Hardware]]
 * [[Guidelines]]
     * [[UI | Guidelines:-UI]]
     * [[DSP | Guidelines:-DSP]]
