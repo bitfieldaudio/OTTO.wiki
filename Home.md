@@ -1,5 +1,8 @@
 Welcome to the OTTO wiki!
-
+---------------
+NOTE: We are in the process of migrating all documentation to the website: [https://otto-project.github.io](https://otto-project.github.io)
+This wiki will slowly be emptied.
+---------------
 Use the wiki for tutorials and instructions.
 
 Please use the [issues](https://github.com/topisani/OTTO/issues) for following cases:
